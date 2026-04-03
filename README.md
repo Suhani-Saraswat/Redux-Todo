@@ -1,16 +1,40 @@
-# React + Vite
+# ✅ Redux Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-Frontend-blue)
+![Redux](https://img.shields.io/badge/Redux-State%20Management-purple)
+![Vite](https://img.shields.io/badge/Vite-Build%20Tool-yellow)
+![JavaScript](https://img.shields.io/badge/JavaScript-Logic-green)
 
-Currently, two official plugins are available:
+A simple Todo application built using React and Redux to understand state management in modern frontend development. This project focuses on handling task creation, deletion, and state updates efficiently using Redux while exploring component-based architecture and fast development workflow through Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Add new tasks
+* Delete tasks
+* Manage state using Redux
+* Fast development with Vite
+* Clean component structure
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Technologies Used
+
+* React.js
+* Redux
+* JavaScript
+* CSS
+* Vite
+
+---
+
+## 🎯 Learning Purpose
+
+This project was created to practice Redux fundamentals, understand centralized state management, and improve React application structure.
+
+---
+
+## 👩‍💻 Author
+
+**Suhani Saraswat**
